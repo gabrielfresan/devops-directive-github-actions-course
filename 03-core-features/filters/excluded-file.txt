@@ -1,0 +1,8 @@
+Test File for TXT Exclusion
+
+This file modification should NOT trigger the workflow because:
+- It's a .txt file
+- The workflow filter EXCLUDES .txt files: !03-core-features/filters/*.txt
+- Even though it's in the 03-core-features/filters/ path, the exclusion rule takes precedence
+
+Timestamp: Modified at 2025-10-23 for testing PR triggers (negative test case)
